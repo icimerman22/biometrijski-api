@@ -1,0 +1,7 @@
+/postavke.json
+/rezultati.csv
+/.venv/
+/python_code/.build/
+__pycache__/
+*.py[cod]
+/datasets/
