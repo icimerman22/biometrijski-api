@@ -4,7 +4,7 @@
 **Izradili:** Ivan Cimerman i Laura Kronast
 
 Praktični dio ovog projekta je prototip za biometrijsku provjeru identiteta na temelju fotografije lica.
-Aplikacija uspoređuje četiri varijante lokalnog API-ja nad istim fotografijama iz skupa AT&T/ORL i pri istom pragu odluke. Mjeri koliko često sustav ispravno prihvaća korisnika, koliko traje prijava i kako pojedine varijante obrađuju ponovljene zahtjeve (Replay napadi)
+Aplikacija uspoređuje četiri varijante lokalnog API-ja nad istim fotografijama iz skupa AT&T/ORL i pri istom pragu odluke. Mjeri koliko često sustav ispravno prihvaća korisnika, koliko traje prijava i kako pojedine varijante obrađuju ponovljene zahtjeve (Replay napadi). 
 
 | Varijanta | Obrada zahtjeva |
 | --- | --- |
